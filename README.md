@@ -179,19 +179,6 @@ rm -rf ~/.config/pomodoro-timer
 
 ---
 
-## 🎨 Paleta de Cores
-
-| Elemento | Hex | Preview |
-|----------|-----|---------|
-| Fundo | `#0b0e1a` | ![#0b0e1a](https://via.placeholder.com/12/0b0e1a/0b0e1a.png) |
-| Foco | `#ff4d6a` | ![#ff4d6a](https://via.placeholder.com/12/ff4d6a/ff4d6a.png) |
-| Pausa curta | `#69f0ae` | ![#69f0ae](https://via.placeholder.com/12/69f0ae/69f0ae.png) |
-| Pausa longa | `#ffd740` | ![#ffd740](https://via.placeholder.com/12/ffd740/ffd740.png) |
-| Timer | `#4fc3f7` | ![#4fc3f7](https://via.placeholder.com/12/4fc3f7/4fc3f7.png) |
-| Cronômetro | `#b388ff` | ![#b388ff](https://via.placeholder.com/12/b388ff/b388ff.png) |
-
----
-
 ## 🛠 Tecnologias
 
 - **Python 3** — Linguagem principal
